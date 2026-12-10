@@ -117,3 +117,28 @@ Nachtrag 17.09.2026: Branchenseite Heilberufe nach Konzept aus dem Chat (`handof
 - Entscheidung Nils: **kein Rank Math.** SEO, Meta und Schema über Meta Box,
   Bricks und einen kleinen SEO-Kern nach `grundsaetze/seo-meta-schema-ohne-rank-math.md`.
   Weiterleitungen laut Kapitel 10 (`handoff/REDIRECTS.md` angepasst).
+
+### Nachtrag 10.12.2026 (2): Basis und Seite Arztpraxen
+
+- Einstellungen: Zeitzone Europe/Berlin, Datum `j. F Y`, Zeit `H:i`.
+  Sprache bleibt `en_US`, weil das deutsche Sprachpaket fehlt
+  (Einstellungen › Allgemein › Sprache „Deutsch“ installiert es; per REST
+  nicht möglich).
+- `color-scheme` für Hell und Dunkel steht im Custom CSS des Header-
+  Templates 52 (Seiteneinstellungen), weil der MCP das globale Custom CSS
+  nicht schreiben darf. Lädt auf jeder Seite mit Header.
+- Seite „Arztpraxen“ (163, `/branchen/arztpraxen/`, Entwurf) gebaut:
+  Hero, Kennen Sie das, drei Feature-Blöcke (Telefonie/Placetel,
+  Online-Termine/Doctolib, Website und Google-Profil), Urlaubs-Service
+  (Concierge), Recruiting, „Alles aus einer Hand“ (vier Kacheln mit Links
+  auf Leistungen und Partner), Referenzen, Digital-Check, FAQ (7),
+  Kontakt mit Formular-Template 165. Baum per
+  `handoff/tools/build-arztpraxen.py` aus Heilberufe (196) abgeleitet.
+  Neues Motiv m61 (Attachment 265, GPT Image, Ärztin am Laptop); m10 hat
+  einen Bildbruch und bleibt ungenutzt.
+- Prüfung: Seite kurz veröffentlicht, mit `handoff/tools/shot.js`
+  (Playwright über den Proxy, Desktop, Mobil, Dunkel) fotografiert, wieder
+  auf Entwurf gesetzt.
+- Offen auf der Seite: Platzhalter „[Leistungsumfang ergänzen]“ in den
+  Referenzkarten Tibarg und Dialyse (wie Heilberufe); Prototyp
+  `praxen.html` entspricht noch dem Stand September.
