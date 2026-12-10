@@ -15,7 +15,7 @@ import json, sys, urllib.request, urllib.error, os, tempfile
 URL = "https://relaunch.digital-avenue.de/wp-json/mcp/mcp-adapter-default-server"
 HDR = {"Content-Type": "application/json", "Accept": "application/json, text/event-stream",
        "Authorization": "Basic " + os.environ.get("BRICKS_MCP_AUTH", "proxy"),
-       "MCP-Protocol-Version": "2025-06-18"}
+       "MCP-Protocol-Version": "2025-06-18", "User-Agent": "curl/8.5.0"}
 SESS = os.path.join(tempfile.gettempdir(), "da-mcp-session")
 def post(body, sid=None):
     h = dict(HDR)
