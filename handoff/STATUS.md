@@ -107,3 +107,13 @@ Nachtrag 17.09.2026: Branchenseite Heilberufe nach Konzept aus dem Chat (`handof
   m53 bis m60, Startseite und Footer verlinkt. Weiterleitungsliste für den
   Launch: `handoff/REDIRECTS.md` (ersetzt den Drive-Plan).
 
+
+### Nachtrag 10.12.2026: Wiederaufnahme
+
+- Staging per MCP abgeglichen: seit 09.10.2026 unverändert, inzwischen
+  Bricks 2.5 und WordPress 7.2. Plugin „Digital Avenue Parameter“ ist
+  installiert (Widerspruch zur Entscheidung Meta Box Settings Page).
+- `handoff/tools/mcpcall.py` sendet einen curl-User-Agent (sonst nginx-403).
+- Entscheidung Nils: **kein Rank Math.** SEO, Meta und Schema über Meta Box,
+  Bricks und einen kleinen SEO-Kern nach `grundsaetze/seo-meta-schema-ohne-rank-math.md`.
+  Weiterleitungen laut Kapitel 10 (`handoff/REDIRECTS.md` angepasst).
