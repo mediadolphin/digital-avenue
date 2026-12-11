@@ -2,8 +2,10 @@
 
 Stand 09.10.2026. Ersetzt den Redirect-Plan aus Google Drive (Juni 2026,
 drei Säulen). Grundlage: Sitemap der Live-Site (page-, service- und
-local-sitemap) und das URL-Inventar. Anlegen als 301 in Rank Math ›
-Redirections, Plugin-Reste als 410.
+local-sitemap) und das URL-Inventar. Anlegen als 301, Plugin-Reste als 410. Seit 10.12.2026 ohne Rank Math:
+Einträge in die klonbare Gruppe „Weiterleitungen“ der Einstellungsseite
+„SEO & Firma“ (Grundsatz `grundsaetze/seo-meta-schema-ohne-rank-math.md`,
+Kapitel 10). Dazu `/sitemap_index.xml` → `/wp-sitemap.xml` (301).
 
 | Alt (digital-avenue.de) | Neu | Code |
 |---|---|---|
